@@ -30,7 +30,7 @@ tags:
 
 这座城市，就是我正在做的独立游戏项目：**《1 号宇宙》（universe-1）**。
 
-<img src="/images/posts/universe-1-coast.jpg" alt="《1 号宇宙》游戏内俯视截图：辛尼城的海滨道路、棕榈树长影、沙滩与延伸入海的木栈道" caption="《1 号宇宙》游戏内截图：辛尼城的临海沙滩与木栈道" width="1600" height="900" />
+<img src="https://pub-61f1a97788f1425894bfc0ead4718906.r2.dev/images/posts/2026/12/31/universe-1-coast.jpg" alt="《1 号宇宙》游戏内俯视截图：辛尼城的海滨道路、棕榈树长影、沙滩与延伸入海的木栈道" caption="《1 号宇宙》游戏内截图：辛尼城的临海沙滩与木栈道" />
 
 ---
 

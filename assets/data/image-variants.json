@@ -4140,5 +4140,26 @@
         "bytes": 123550
       }
     ]
+  },
+  "https://pub-61f1a97788f1425894bfc0ead4718906.r2.dev/images/posts/2026/12/31/universe-1-coast.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/images/optimized/a18839ee6c88ad6fb3fd-480.webp",
+        "width": 480,
+        "bytes": 10198
+      },
+      {
+        "src": "/images/optimized/a18839ee6c88ad6fb3fd-960.webp",
+        "width": 960,
+        "bytes": 29220
+      },
+      {
+        "src": "/images/optimized/a18839ee6c88ad6fb3fd-1440.webp",
+        "width": 1440,
+        "bytes": 60362
+      }
+    ]
   }
 }

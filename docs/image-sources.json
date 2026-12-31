@@ -2071,6 +2071,16 @@
       "format": "PNG",
       "object_key": "images/posts/2023/04/03/f7e387d9b99459f33d6852dfdc82dcca.png",
       "url": "https://pub-61f1a97788f1425894bfc0ead4718906.r2.dev/images/posts/2023/04/03/f7e387d9b99459f33d6852dfdc82dcca.png"
+    },
+    {
+      "source": "local:universe-1-coast.jpg",
+      "sha256": "a18839ee6c88ad6fb3fd12e17d371a5f1fe45842b9e1b0e08b9ec3b698393b73",
+      "bytes": 168463,
+      "width": 1600,
+      "height": 900,
+      "format": "JPEG",
+      "object_key": "images/posts/2026/12/31/universe-1-coast.jpg",
+      "url": "https://pub-61f1a97788f1425894bfc0ead4718906.r2.dev/images/posts/2026/12/31/universe-1-coast.jpg"
     }
   ],
   "removed": [
